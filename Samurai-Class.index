@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<index>
+    <info>
+        <name>Chroniclemaker: Samurai Class</name>
+        <update version="0.0.1">
+            <file name="Samurai-Class.index" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/Samurai-Class.index" />
+        </update>
+    </info>
+    <files>
+        <file name="class-samurai.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/class-samurai.xml" />
+        <file name="samurai-wanderingflame.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-wanderingflame.xml" />
+        <file name="source.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/source.xml"/>
+        <file name="samurai-unbrokencircle.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-unbrokencircle.xml" />
+        <file name="samurai-drawnblade.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-drawnblade.xml" />
+        <file name="samurai-gentleblade.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-gentleblade.xml" />
+        <file name="samurai-silentbow.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-silentbow.xml" />
+        <file name="items-samurai.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/items-samurai.xml" />
+        <file name="items-weapons.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/items-weapons.xml" />
+    </files>
+</index>
