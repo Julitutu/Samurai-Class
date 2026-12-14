@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of the Drawn Blade</name>
+		<description>The Art of the Drawn Blade subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-drawnblade.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-drawnblade.xml" />
+		</update>
+	</info>
+
+	<element name="Art of the Drawn Blade" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_DRAWN_BLADE">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>The Drawn Blade is the art of lightning-fast movement and the delayed strike. The enemy sees the Samurai take only a few steps. Then they fall.</p>
+			<p class="indent">Those who walk this Path channel Bushidō into a single instant of absolute speed, turning space into a mere detail and time into an illusion.</p>
+			<p class="indent">This Art is ideal for those who want to portray a swift, explosive, cinematic Samurai, capable of deciding a battle in a flash.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_DAWN_FLASH" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_TO_DRAW_IS_TO_STRIKE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_SECRET_TECHNIQUE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_STEADY_HAND" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_IMPERCEPTIBLE_SLASH" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_CUTTING_TIME" />
+			<p class="flavor">"I did not see the blade move. I only saw his body split apart."<br/>— Grand Master Takayori of the Crimson Sheath</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_DAWN_FLASH" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_TO_DRAW_IS_TO_STRIKE" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_SECRET_TECHNIQUE" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_STEADY_HAND" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_IMPERCEPTIBLE_SLASH" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_CUTTING_TIME" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_LIGHTNING_STEP" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_INVISIBLE_HUNTER" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_LIGHTNING_STEP" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_INVISIBLE_HUNTER" />
+		</rules>
+	</element>
+
+	<element name="Lightning Step" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_LIGHTNING_STEP">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>As part of the Attack action, you can spend 1 Bushidō Point to move up to 10 feet without provoking opportunity attacks before making the attack.</p>
+			<p class="indent">If you hit, you can move another 10 feet without provoking opportunity attacks.</p>
+		</description>
+		<sheet alt="Lightning Step" usage="1 BP">
+			<description>Attack action: move up to 10 ft before attacking and 10 ft more on hit. Neither provokes.</description>
+		</sheet>
+	</element>
+
+	<element name="Invisible Hunter" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_INVISIBLE_HUNTER">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points</em></p>
+			<p>When you take the Dash action, you can spend 2 Bushidō Points to move through the spaces of hostile creatures during that movement. The spaces occupied by the creatures you move through are difficult terrain. You cannot end your movement in a creature's space.</p>
+			<p class="indent">At the end of the movement, you can make one melee weapon attack against each creature you moved through in this way.</p>
+			<p class="indent">You cannot use a bonus action to Dash on the same turn you use this technique.</p>
+		</description>
+		<sheet alt="Invisible Hunter" usage="2 BP">
+			<description>Dash (no Bonus Action Dash this turn): cross enemy spaces as difficult terrain, ending outside. Then make 1 melee weapon attack per foe crossed.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Dawn Flash" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_DAWN_FLASH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_DAWN_FLASH</requirements>
+		<description>
+			<p>When you roll initiative, you can add your Wisdom modifier to the roll.</p>
+			<p class="indent">In addition, during the first round of combat, your speed increases by 20 feet.</p>
+		</description>
+		<sheet alt="Dawn Flash">
+			<description>+{{wisdom:modifier}} initiative. +20 ft Speed in round 1.</description>
+		</sheet>
+		<rules>
+			<stat name="initiative" value="wisdom:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 3: To Draw Is to Strike" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_TO_DRAW_IS_TO_STRIKE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_TO_DRAW_IS_TO_STRIKE</requirements>
+		<description>
+			<p>You gain proficiency in Acrobatics; if you already have proficiency in that skill, you instead gain Expertise.</p>
+			<p class="indent">In addition, you can draw or sheathe a weapon as part of any attack you make.</p>
+		</description>
+		<sheet alt="To Draw Is to Strike">
+			<description>Draw or sheathe with any attack.</description>
+		</sheet>
+		<rules>
+            <grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_ACROBATICS" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Secret Technique of the Three Steps" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_SECRET_TECHNIQUE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_SECRET_TECHNIQUE</requirements>
+		<description>
+			<p>The first time you hit a creature using the Attack action on your turn, you can move through its space and position yourself in an unoccupied space directly on the opposite side from where you made the attack.</p>
+			<p class="indent">This movement does not provoke opportunity attacks and must end in an unoccupied space you can occupy. If there is no valid space on the opposite side, you cannot use this feature.</p>
+		</description>
+		<sheet alt="Secret Technique of the Three Steps">
+			<description>First Attack action hit on your turn: cross target to empty space directly opposite without provoking.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Steady Hand" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_STEADY_HAND">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_STEADY_HAND</requirements>
+		<description>
+			<p>You can draw or sheathe your weapon even while grappled or restrained, provided you are not fully incapacitated.</p>
+			<p class="indent">In addition, you have advantage on checks made to avoid being disarmed.</p>
+		</description>
+		<sheet alt="Steady Hand">
+			<description>Draw/sheathe even if Grappled or Restrained unless Incapacitated. Adv on checks vs disarm.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Imperceptible Slash" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_IMPERCEPTIBLE_SLASH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_IMPERCEPTIBLE_SLASH</requirements>
+		<description>
+			<p>Before making a melee attack, you can declare that you are using this feature.</p>
+			<p class="indent">If the attack hits, add half your Samurai level to the damage.</p>
+			<p class="indent">You can use this feature a number of times equal to your Wisdom modifier per long rest.</p>
+		</description>
+		<sheet alt="Imperceptible Slash" usage="{{wisdom:modifier}}/Long Rest">
+			<description>Declare before melee attack: +{{level:samurai:half}} damage on hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Cutting Time" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_DRAWN_BLADE_CUTTING_TIME">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_CUTTING_TIME</requirements>
+		<description>
+			<p>You have perfected the art of striking between one heartbeat and the next.</p>
+			<p class="indent">Once per long rest, you can focus all your energy to act at extraordinary speed. Until the end of your turn:</p>
+			<ul>
+				<li>your movement does not provoke opportunity attacks</li>
+				<li>creatures cannot take reactions</li>
+				<li>all your attacks have advantage</li>
+			</ul>
+			<p class="indent">At the end of your turn, all creatures hit in this way take the attack's damage simultaneously.</p>
+			<p class="indent">If a creature is reduced to 0 hit points by this effect, it falls only after your turn ends.</p>
+		</description>
+		<sheet alt="Cutting Time" usage="1/Long Rest">
+			<description>This turn: no Reactions or opportunity attacks. Adv on all your attacks. Apply all hit damage together at turn end. Targets at 0 HP fall afterward.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_BUSHIDO_TECHNIQUES" />
+	<element name="Dawn Flash Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_DAWN_FLASH" />
+	<element name="To Draw Is to Strike Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_TO_DRAW_IS_TO_STRIKE" />
+	<element name="Secret Technique of the Three Steps Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_SECRET_TECHNIQUE" />
+	<element name="Steady Hand Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_STEADY_HAND" />
+	<element name="Imperceptible Slash Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_IMPERCEPTIBLE_SLASH" />
+	<element name="Cutting Time Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_DRAWN_BLADE_CUTTING_TIME" />
+
+</elements>

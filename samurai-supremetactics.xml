@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of Supreme Tactics</name>
+		<description>The Art of Supreme Tactics subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-supremetactics.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-supremetactics.xml" />
+		</update>
+	</info>
+
+	<element name="Art of Supreme Tactics" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_SUPREME_TACTICS">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>Some Samurai do not dominate the battlefield through speed or strength: through the experience of battle and the study of war, they have learned to dominate a clash before it even begins.</p>
+			<p class="indent">They observe. They calculate. They anticipate. Every movement is part of a greater design: they see every ally as a piece aware of its role, and they patiently await every enemy mistake, ready to seize the moment and turn it against them.</p>
+			<p class="indent">Where others fight, these Samurai have already won before striking.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_GENERALS_EYE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BATTLE_PLAN" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_TACTICAL_PATTERN" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_STRATEGIC_ANALYSIS" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_PERFECT_STRATEGY" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_GENERALS_EYE" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BATTLE_PLAN" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_TACTICAL_PATTERN" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_STRATEGIC_ANALYSIS" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_PERFECT_STRATEGY" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_COORDINATED_ORDER" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_READING_THE_FIELD" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_COORDINATED_ORDER" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_READING_THE_FIELD" />
+		</rules>
+	</element>
+
+	<element name="Coordinated Order" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_COORDINATED_ORDER">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point - Bonus Action</em></p>
+			<p>As a bonus action, choose one allied creature within 30 feet that can see or hear you; that creature can use its Reaction to make one weapon attack.</p>
+			<p class="indent">If it hits, it adds your Intelligence modifier to the damage.</p>
+		</description>
+		<sheet alt="Coordinated Order" action="Bonus Action" usage="1 BP">
+			<description>Ally within 30 ft who sees or hears you can use Reaction for 1 weapon attack (+{{intelligence:modifier}} damage).</description>
+		</sheet>
+	</element>
+
+	<element name="Reading the Field" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_READING_THE_FIELD">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When a creature within 30 feet makes an attack roll, you can use your Reaction to grant advantage or impose disadvantage on that roll (your choice).</p>
+			<p class="indent">You must declare it before the roll is made.</p>
+		</description>
+		<sheet alt="Reading the Field" action="Reaction" usage="1 BP">
+			<description>Attacker within 30 ft: grant Adv or impose Disadv before roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: General's Eye" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_GENERALS_EYE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_GENERALS_EYE</requirements>
+		<description>
+			<p>Your presence guides the flow of battle.</p>
+			<p class="indent">You gain proficiency in Insight or History (your choice). If you already have proficiency, you instead gain Expertise.</p>
+			<p class="indent">In addition, you can add your Intelligence modifier to initiative rolls.</p>
+		</description>
+		<sheet alt="General's Eye">
+			<description>+{{intelligence:modifier}} initiative.</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Skill (General's Eye)" supports="General Eye Skill" />
+			<stat name="initiative" value="intelligence:modifier" />
+		</rules>
+	</element>
+	<element name="Insight" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_INSIGHT_PROF">
+		<supports>General Eye Skill</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency or Expertise in Insight.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_INSIGHT" />
+		</rules>
+	</element>
+	<element name="History" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_HISTORY_PROF">
+		<supports>General Eye Skill</supports>
+		<compendium display="false" />
+		<description>
+			<p>You gain proficiency or Expertise in History.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_HISTORY" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Battle Plan" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_BATTLE_PLAN">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_BATTLE_PLAN</requirements>
+		<description>
+			<p>Your mind constantly analyzes the battlefield, anticipating your allies' movements.</p>
+			<p class="indent">At the start of combat, after rolling initiative, you can choose a number of allied creatures equal to your Intelligence modifier (minimum 1).</p>
+			<p class="indent">Until the end of the first round of combat, the chosen creatures gain one of the following benefits (your choice):</p>
+			<ul>
+				<li>a 10-foot bonus to speed</li>
+				<li>a +1 bonus to attack rolls</li>
+			</ul>
+		</description>
+		<sheet alt="Battle Plan">
+			<description>After initiative, give up to {{supreme tactics:int}} allies +10 ft Speed or +1 to hit each for round 1.</description>
+		</sheet>
+		<rules>
+			<stat name="supreme tactics:int" value="1" bonus="base" />
+			<stat name="supreme tactics:int" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Tactical Pattern" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_TACTICAL_PATTERN">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_TACTICAL_PATTERN</requirements>
+		<description>
+			<p>When you use a Bushidō Technique that involves an ally, that ally also gains one of the following benefits (your choice):</p>
+			<ul>
+				<li>+2 AC until the start of your next turn</li>
+				<li>+1 to saving throws until the start of your next turn</li>
+				<li>speed increased by 10 feet until the start of your next turn</li>
+			</ul>
+		</description>
+		<sheet alt="Tactical Pattern">
+			<description>Ally involved in your technique gets +2 AC, +1 to saves or +10 ft Speed until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Strategic Analysis" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_STRATEGIC_ANALYSIS">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_STRATEGIC_ANALYSIS</requirements>
+		<description>
+			<p>Your mind is capable of breaking an enemy down into useful information in the midst of battle.</p>
+			<p class="indent">As a bonus action, you can choose a number of creatures you can see within 60 feet equal to your Intelligence modifier (minimum 1).</p>
+			<p class="indent">For each chosen creature, you can select one of the following pieces of information to learn:</p>
+			<ul>
+				<li>Armor Class</li>
+				<li>Hit Point Maximum</li>
+				<li>Damage Resistances or Immunities</li>
+				<li>Damage Vulnerabilities (if any)</li>
+				<li>Speed</li>
+				<li>Bonus to a specific saving throw (your choice)</li>
+				<li>The function of an attack, ability, or spell you have seen that creature use</li>
+			</ul>
+			<p class="indent">The information gained remains known to you for the duration of the encounter.</p>
+			<p class="indent">You can use this feature a number of times equal to your Intelligence modifier (minimum 1) per short rest.</p>
+			<p class="indent">The Dungeon Master may provide this information either directly or descriptively, depending on narrative needs.</p>
+		</description>
+		<sheet alt="Strategic Analysis" action="Bonus Action" usage="{{supreme tactics:int}}/Short Rest">
+			<description>Up to {{supreme tactics:int}} targets within 60 ft. Learn one for this encounter: AC, max HP, resistances/immunities, vulnerabilities, Speed, one save bonus or how an observed attack, ability or spell works.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Perfect Strategy" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SUPREME_TACTICS_PERFECT_STRATEGY">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_PERFECT_STRATEGY</requirements>
+		<description>
+			<p>Once per long rest, as a bonus action, you can enter a state of strategic focus for 1 minute.</p>
+			<p class="indent">While it is active:</p>
+			<ul>
+				<li>allies within 60 feet gain a +1 bonus to attack rolls</li>
+				<li>enemies within 60 feet take a -1 penalty to attack rolls</li>
+				<li>when an ally within the area deals damage, it can add your Intelligence modifier once per turn</li>
+				<li>the first time each turn that an enemy creature within 30 feet of you fails an attack roll or a saving throw, you can deal damage to it equal to your Intelligence modifier (minimum 1).</li>
+			</ul>
+		</description>
+		<sheet alt="Perfect Strategy" action="Bonus Action" usage="1/Long Rest">
+			<description>1 min within 60 ft: allies +1 to hit and +{{intelligence:modifier}} damage 1/turn, foes −1 to hit. First enemy within 30 ft each turn to miss or fail a save takes {{supreme tactics:int}} damage.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_BUSHIDO_TECHNIQUES" />
+	<element name="General's Eye Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_GENERALS_EYE" />
+	<element name="Battle Plan Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_BATTLE_PLAN" />
+	<element name="Tactical Pattern Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_TACTICAL_PATTERN" />
+	<element name="Strategic Analysis Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_STRATEGIC_ANALYSIS" />
+	<element name="Perfect Strategy Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SUPREME_TACTICS_PERFECT_STRATEGY" />
+
+</elements>

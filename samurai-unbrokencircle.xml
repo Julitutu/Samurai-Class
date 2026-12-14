@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of the Unbroken Circle</name>
+		<description>The Art of the Unbroken Circle subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-unbrokencircle.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-unbrokencircle.xml" />
+		</update>
+	</info>
+
+	<element name="Art of the Unbroken Circle" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_UNBROKEN_CIRCLE">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>Some Samurai do not seek the speed of lightning or the heat of flame. They draw a boundary.</p>
+			<p class="indent">An invisible circle around themselves, which none may cross unpunished. Their weapon is not only steel: it is measure, distance, and balance. Every enemy step is calculated. Every mistake, punished.</p>
+			<p class="indent">Those who walk this Art do not chase the opponent. They wait.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_STANCE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_SWEEPING_STRIKE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CENTER_OF_THE_CIRCLE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_RELENTLESS_PRECISION" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCLE_OF_DEATH" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_STANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_SWEEPING_STRIKE" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CENTER_OF_THE_CIRCLE" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_RELENTLESS_PRECISION" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCLE_OF_DEATH" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<p class="indent">The following Techniques can be used only while you are wielding a weapon with the Reach property.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_DISTANT_THREAT" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCULAR_PUSH" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_GUARD" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_DISTANT_THREAT" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCULAR_PUSH" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_GUARD" />
+		</rules>
+	</element>
+
+	<element name="Distant Threat" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_DISTANT_THREAT">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point - Reaction</em></p>
+			<p>When a creature enters your reach for the first time on a turn, you can use your Reaction to make a melee attack against it.</p>
+			<p class="indent">If the attack hits, the creature's speed is reduced to 0 until the end of its turn.</p>
+		</description>
+		<sheet alt="Distant Threat" action="Reaction" usage="1 BP">
+			<description>Reach weapon: melee attack when a creature first enters reach each turn. Hit: Speed 0 until its turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Circular Push" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCULAR_PUSH">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a melee attack, you can force it to make a Strength saving throw, DC: 8 + your proficiency bonus + your Wisdom modifier.</p>
+			<p class="indent">On a failed save, the creature is pushed 10 feet away from you.</p>
+		</description>
+		<sheet alt="Circular Push" usage="1 BP">
+			<description>Reach weapon melee hit: DC {{bushido:dc}} Str save or push 10 ft away.</description>
+		</sheet>
+	</element>
+
+	<element name="Perimeter Guard" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_GUARD">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points - Bonus Action</em></p>
+			<p>As a bonus action, you assume a defensive stance until the start of your next turn.</p>
+			<p class="indent">While you maintain this stance:</p>
+			<ul>
+				<li>you make opportunity attacks with advantage</li>
+				<li>you gain a +1 bonus to Armor Class</li>
+			</ul>
+		</description>
+		<sheet alt="Perimeter Guard" action="Bonus Action" usage="2 BP">
+			<description>Reach weapon: +1 AC and Adv on opportunity attacks until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Perimeter Stance" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_PERIMETER_STANCE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_PERIMETER_STANCE</requirements>
+		<description>
+			<p>You have learned to turn distance into defense.</p>
+			<p class="indent">While you are wielding a weapon with the Reach property:</p>
+			<ul>
+				<li>you gain a +1 bonus to Armor Class against creatures within your reach</li>
+				<li>you have advantage on saving throws to resist being pushed, pulled, or knocked prone</li>
+			</ul>
+			<p class="indent">In addition, you can make opportunity attacks even if a creature uses the Disengage action to move away from you.</p>
+		</description>
+		<sheet alt="Perimeter Stance">
+			<description>Reach weapon: +1 AC vs foes in reach. Adv on saves vs push, pull or knockdown. Disengage doesn't stop your opportunity attacks.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Sweeping Strike" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_SWEEPING_STRIKE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_SWEEPING_STRIKE</requirements>
+		<description>
+			<p>While you are wielding a weapon with the Reach property, when you hit a creature with a melee attack on your turn, you can use your bonus action to make a melee attack against another creature within your reach and adjacent to the original target.</p>
+			<p class="indent">This attack cannot be made against the same creature.</p>
+			<p class="indent">You can use this feature only once per turn.</p>
+		</description>
+		<sheet alt="Sweeping Strike" action="Bonus Action" usage="1/Turn">
+			<description>Reach weapon melee hit on your turn: melee attack another creature in reach adjacent to target.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Center of the Circle" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CENTER_OF_THE_CIRCLE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_CENTER_OF_THE_CIRCLE</requirements>
+		<description>
+			<p>While you are wielding a weapon with the Reach property, terrain within your reach is difficult terrain for hostile creatures.</p>
+			<p class="indent">In addition, when a creature fails a saving throw against one of your Bushidō Techniques, halve its speed until the end of its turn.</p>
+		</description>
+		<sheet alt="Center of the Circle">
+			<description>Reach weapon: difficult terrain for foes in reach. Failed save vs your technique: half Speed until creature's turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Relentless Precision" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_RELENTLESS_PRECISION">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_RELENTLESS_PRECISION</requirements>
+		<description>
+			<p>You have learned to strike with such control of distance that every mistake your opponent makes becomes a fatal wound.</p>
+			<p class="indent">While you are wielding a weapon with the Reach property and a creature is within 10 feet of you, your attacks against it score a critical hit on a roll of 19 or 20 on the d20.</p>
+		</description>
+		<sheet alt="Relentless Precision">
+			<description>Reach weapon: crit on 19–20 vs targets within 10 ft.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Circle of Death" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_UNBROKEN_CIRCLE_CIRCLE_OF_DEATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_CIRCLE_OF_DEATH</requirements>
+		<description>
+			<p>You have turned distance into a sentence.</p>
+			<p class="indent">Once per long rest, as a bonus action, you can begin moving in a continuous flow of steps and cuts, transforming the space around you into a vortex of steel: the Circle of Death. You can keep this technique active for up to 1 minute.</p>
+			<p class="indent">While the effect is active and you are wielding a weapon with the Reach property:</p>
+			<ul>
+				<li>your reach increases by 5 feet</li>
+				<li>at the start of each of your turns, all hostile creatures within your reach take damage equal to your Wisdom modifier (minimum 1)</li>
+				<li>when you hit a creature within your reach, you can force it to choose whether to remain where it is or be pushed 5 feet in a direction of your choice</li>
+			</ul>
+			<p class="indent">The effect ends early if you are incapacitated.</p>
+		</description>
+		<sheet alt="Circle of Death" action="Bonus Action" usage="1/Long Rest">
+			<description>Reach weapon, 1 min or until Incapacitated: +5 ft reach. Foes in reach take {{circle death:dmg}} damage at start of your turns. On hit in reach, target chooses to stay or be pushed 5 ft in your chosen direction.</description>
+		</sheet>
+		<rules>
+			<stat name="circle death:dmg" value="1" bonus="base" />
+			<stat name="circle death:dmg" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_BUSHIDO_TECHNIQUES" />
+	<element name="Perimeter Stance Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_PERIMETER_STANCE" />
+	<element name="Sweeping Strike Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_SWEEPING_STRIKE" />
+	<element name="Center of the Circle Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_CENTER_OF_THE_CIRCLE" />
+	<element name="Relentless Precision Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_RELENTLESS_PRECISION" />
+	<element name="Circle of Death Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_UNBROKEN_CIRCLE_CIRCLE_OF_DEATH" />
+
+</elements>

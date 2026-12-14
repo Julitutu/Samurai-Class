@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<update version="0.0.2">
+			<file name="source.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/source.xml"/>
+		</update>
+	</info>
+	<element name="Chroniclemaker: Samurai Class" type="Source" source="Core" id="ID_CM_SAM_SOURCE_SAMURAI_CLASS">
+		<description>
+			<p class="flavor">"Speed is not haste. It is the absence of hesitation."<br/>— Master Hoshin, Art of the Drawn Steel</p>
+			<p>This class is a fantasy reinterpretation of the Samurai concept, inspired by historical, mythological, and literary elements, but it is not intended to be a faithful or historically accurate representation of any real-world culture.</p>
+			<p>The Samurai presented in this manual is a mythical figure, adapted to the narrative and mechanical needs of a fantasy world. It is not tied to real places, peoples, or historical periods, and it does not strictly reflect the collective imagination or academic interpretations of the historical samurai.</p>
+			<p>If you are looking for a historically accurate warrior, this is not that manual.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">CSC</set>
+			<set name="url">https://chronicle-maker.com/product/class-samurai</set>
+			<set name="image">https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/xanathars-guide-to-everything/Cover.png</set>
+			<set name="author" abbreviation="CHM" url="https://chronicle-maker.com/">Chronicle Maker</set>
+			<set name="third-party">true</set>
+			<set name="supplement">true</set>
+		</setters>
+	</element>
+</elements>

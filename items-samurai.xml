@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Samurai Magic Items</name>
+		<description>Magic Items from Chroniclemaker: Samurai Class.</description>
+		<update version="0.0.1">
+			<file name="items-samurai.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/items-samurai.xml" />
+		</update>
+	</info>
+
+	<element name="Sheath of the Silent Oath" type="Magic Item" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_MAGIC_ITEM_SHEATH_OF_THE_SILENT_OATH">
+		<description>
+			<p>It is said that these sheaths are crafted by artisans of exceptional skill. Each sheath is inscribed on the inside—unseen by the eye—with a fragment of its owner’s Oath. When the blade is drawn, it is not only steel that emerges… but the very will of the Samurai.</p>
+			<p class="indent">This sheath can only be used with a melee weapon for which the Samurai has Weapon Mastery.</p>
+			<p class="indent">When the Samurai draws the weapon from the sheath to make the first attack of the turn, they can gain a bonus to the attack roll equal to their Wisdom modifier (minimum +1). If that attack hits, the Samurai can choose to deal no damage and instead regain 1 Bushidō Point.</p>
+			<p class="indent">This effect can be used a number of times equal to your proficiency bonus per long rest.</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">300</set>
+		</setters>
+	</element>
+
+	<element name="Armor of Iron Discipline" type="Magic Item" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_MAGIC_ITEM_ARMOR_OF_IRON_DISCIPLINE">
+		<description>
+			<p>Forged for warriors who have chosen never to yield, the Armor of Iron Discipline does not merely protect the body, but reinforces the will of its wearer. Its plates are tinted with pigments created through rituals performed during its forging, symbolizing sacrifice and perseverance.</p>
+			<p class="indent">This armor is considered medium armor (base AC 15 + Dexterity modifier, maximum +2).</p>
+			<p class="indent">When you spend at least 1 Bushidō Point, you gain temporary hit points equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">Once per long rest, when you would drop to 0 hit points but not die outright, you can instead remain at 1 hit point. After using this effect, you cannot gain temporary hit points from this armor again until the end of a long rest.</p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Medium">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_MEDIUM</set>
+			<set name="slot">body</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">1200</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:armor" value="15" bonus="base" />
+			<stat name="ac:armored:dexterity:cap" value="2" bonus="cap" />
+		</rules>
+	</element>
+
+	<element name="Flute of the Silent Sound" type="Magic Item" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_MAGIC_ITEM_FLUTE_OF_THE_SILENT_SOUND">
+		<description>
+			<p>Crafted from ancient bamboo, smoothed by time and carved with symbols nearly worn away. It is said that the most disciplined Samurai could calm their spirit in the midst of battle simply by bringing the flute to their lips.</p>
+			<p class="indent">This bamboo flute can be played as an action. When you do, choose one of the following effects:</p>
+			<ul>
+				<li><strong>Melody of Calm:</strong> You and allied creatures within 20 feet gain advantage on the next Wisdom saving throw made within 1 minute.</li>
+				<li><strong>Rhythm of the Path:</strong> Until the start of your next turn, the Bushidō Point cost of the next Technique you use is reduced by 1 (minimum 1).</li>
+				<li><strong>Echo of Silence:</strong> One creature of your choice within 30 feet must make a Wisdom saving throw (DC = 8 + proficiency bonus + Wisdom modifier). On a failed save, it is charmed by you until the end of its next turn.</li>
+			</ul>
+			<p class="indent">You can use the flute a number of times equal to your Wisdom modifier (minimum 1) per long rest.</p>
+		</description>
+		<setters>
+			<set name="keywords">musical instrument, flute</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="slot">onehand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">300</set>
+			<set name="weight" lb="1">1 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Omamori of Fate" type="Magic Item" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_MAGIC_ITEM_OMAMORI_OF_FATE">
+		<description>
+			<p>Each Omamori of Fate is sealed without even its bearer knowing the prayer contained within. Some Samurai believe destiny is a path already laid. Others believe it is a blade still in its sheath. The omamori offers no answers—it simply reminds you that every choice… is already a step toward what you will become.</p>
+			<p class="indent">This small cloth talisman, sealed with a ritual knot, must be worn or carried to function.</p>
+			<p class="indent">You gain a +1 bonus to Wisdom and Charisma saving throws.</p>
+			<p class="indent">When you fail a saving throw, you can spend 2 Bushidō Points to reroll it. You must use the new result (usable once per short rest).</p>
+			<p class="indent">Once per long rest, when you suffer a critical hit, you can turn it into a normal hit.</p>
+			<p class="indent">If you deliberately break your Oath, the omamori burns and loses all its magical properties.</p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">950</set>
+			<set name="equippable">true</set>
+		</setters>
+		<rules>
+			<stat name="wisdom:save:misc" value="1" />
+			<stat name="charisma:save:misc" value="1" />
+		</rules>
+	</element>
+
+</elements>

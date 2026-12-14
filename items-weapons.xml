@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Samurai Weapons</name>
+		<description>Weapons and Weapon Mastery features from Chroniclemaker: Samurai Class.</description>
+		<update version="0.0.1">
+			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/items-weapons.xml" />
+		</update>
+	</info>
+
+	<!-- Melee Weapons -->
+	<element name="Katana" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_KATANA">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_GRAZE</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Graze.</b> If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d8</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_KATANA</set>
+		</setters>
+	</element>
+
+	<element name="Wakizashi" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_WAKIZASHI">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_GROUP_SWORDS, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Nick.</b> When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d6</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">15</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_WAKIZASHI</set>
+		</setters>
+	</element>
+
+	<element name="Tantō" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_TANTO">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN, ID_WOTC_PHB24_WEAPON_PROPERTY_NICK</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Nick.</b> When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d4</set>
+			<set name="range">20/60</set>
+			<set name="weight" lb="1">1 lb.</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_TANTO</set>
+		</setters>
+	</element>
+
+	<element name="Naginata" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_NAGINATA">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_GROUP_POLEARMS, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Cleave.</b> If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d10</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="cost" currency="gp">20</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_NAGINATA</set>
+		</setters>
+	</element>
+
+	<element name="Yari" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_YARI">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SPEARS, ID_WOTC_PHB24_WEAPON_GROUP_POLEARMS, ID_WOTC_PHB24_WEAPON_PROPERTY_TOPPLE</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Topple.</b> If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d6</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">5</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YARI</set>
+		</setters>
+	</element>
+
+	<element name="Ōno" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_ONO">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_AXES, ID_WOTC_PHB24_WEAPON_PROPERTY_CLEAVE</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Cleave.</b> If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="slashing">1d8</set>
+			<set name="versatile">1d10</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="cost" currency="gp">15</set>
+			<set name="slot">onehand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_ONO</set>
+		</setters>
+	</element>
+
+	<!-- Ranged Weapons -->
+	<element name="Yumi" type="Weapon" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_WEAPON_YUMI">
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_BOWS, ID_WOTC_PHB24_WEAPON_PROPERTY_SLOW</supports>
+		<description>
+			<div class="sidebar" style="margin-top:10px">
+				<h5>MASTERY</h5>
+				<p><b>Slow.</b> If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.</p>
+			</div>
+		</description>
+		<setters>
+			<set name="category">Weapons</set>
+			<set name="damage" type="piercing">1d8</set>
+			<set name="range">150/600; Arrow</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="slot">twohand</set>
+			<set name="proficiency">ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YUMI</set>
+		</setters>
+	</element>
+
+	<!-- Weapon Mastery Features -->
+	<element name="Katana (Graze)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_KATANA_GRAZE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_KATANA</requirements>
+		<compendium display="false" />
+		<description>
+			<p>If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.</p>
+		</description>
+		<sheet>
+			<description>If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.</description>
+		</sheet>
+	</element>
+
+	<element name="Wakizashi (Nick)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_WAKIZASHI_NICK">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_WAKIZASHI</requirements>
+		<compendium display="false" />
+		<description>
+			<p>When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Tantō (Nick)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_TANTO_NICK">
+		<supports>Weapon Mastery, Simple, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_TANTO</requirements>
+		<compendium display="false" />
+		<description>
+			<p>When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action.</description>
+		</sheet>
+	</element>
+
+	<element name="Naginata (Cleave)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_NAGINATA_CLEAVE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_NAGINATA</requirements>
+		<compendium display="false" />
+		<description>
+			<p>If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Yari (Topple)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_YARI_TOPPLE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YARI</requirements>
+		<compendium display="false" />
+		<description>
+			<p>If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.</p>
+		</description>
+		<sheet>
+			<description>If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 + the ability modifier used to make the attack roll and your PB). On a failed save, the creature has the Prone condition.</description>
+		</sheet>
+	</element>
+
+	<element name="Ōno (Cleave)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_ONO_CLEAVE">
+		<supports>Weapon Mastery, Martial, Melee</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_ONO</requirements>
+		<compendium display="false" />
+		<description>
+			<p>If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon's damage, but don't add your ability modifier to that damage unless that modifier is negative.</description>
+		</sheet>
+	</element>
+
+	<element name="Yumi (Slow)" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_MASTERY_PROPERTY_YUMI_SLOW">
+		<supports>Weapon Mastery, Martial, Ranged</supports>
+		<requirements>ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YUMI</requirements>
+		<compendium display="false" />
+		<description>
+			<p>If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.</p>
+		</description>
+		<sheet>
+			<description>If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn't exceed 10 feet.</description>
+		</sheet>
+	</element>
+
+    
+	<!-- Group Proficiency -->
+	<element name="Weapon Proficiency (Samurai Weapons)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_SAMURAI_WEAPONS">
+		<rules>
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_KATANA" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_WAKIZASHI" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_TANTO" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_NAGINATA" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YARI" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_ONO" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YUMI" />
+		</rules>
+	</element>
+
+	<!-- Individual Weapon Proficiencies -->
+	<element name="Weapon Proficiency (Katana)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_KATANA">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Wakizashi)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_WAKIZASHI">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_GROUP_SWORDS</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Tantō)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_TANTO">
+		<supports>Weapon, Simple, Melee, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_FINESSE, ID_INTERNAL_WEAPON_PROPERTY_LIGHT, ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Naginata)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_NAGINATA">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_WOTC_PHB24_WEAPON_GROUP_POLEARMS</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Yari)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YARI">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_REACH, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_SPEARS, ID_WOTC_PHB24_WEAPON_GROUP_POLEARMS</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Ōno)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_ONO">
+		<supports>Weapon, Martial, Melee, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_DAMAGE_TYPE_SLASHING, ID_INTERNAL_WEAPON_PROPERTY_VERSATILE, ID_INTERNAL_WEAPON_GROUP_AXES</supports>
+	</element>
+
+	<element name="Weapon Proficiency (Yumi)" type="Proficiency" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_YUMI">
+		<supports>Weapon, Martial, Ranged, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_BOWS</supports>
+	</element>
+
+</elements>

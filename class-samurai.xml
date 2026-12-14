@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Samurai</name>
+		<description>The Samurai class from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="class-samurai.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/class-samurai.xml" />
+		</update>
+	</info>
+
+	<element name="Samurai" type="Class" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_SAMURAI">
+		<description>
+			<p>The Samurai is not merely a trained warrior, but an individual who has chosen to bind their existence to a Path. This Path is not a law imposed from without, but a set of precepts internalized through discipline, sacrifice, and battle.</p>
+			<p class="indent">The Samurai embodies the balance between steel, will, and spirit. Every action in battle reflects their relationship with their Code: a bond that may strengthen, crack, or shatter entirely.</p>
+			<p class="indent">Becoming a Samurai does not mean being born into a warrior bloodline, nor receiving a formal title. One becomes a Samurai the moment they consciously accept the Path, swearing themselves to a Code that demands control, responsibility, and absolute determination.</p>
+			<h4>HOW A SAMURAI IS FORGED</h4>
+			<p>There is no single path. Some are trained from childhood by wandering masters or ancient martial orders. Others survive a battle that should have killed them, and come to understand that only absolute discipline kept them alive. Still others are common warriors who, when faced with an impossible choice, decide not to turn back.</p>
+			<p class="indent">The decisive moment is not training, but choice. <em>“The blade follows you only after you decide who you are.”</em></p>
+			<p class="indent">From that moment on, the Samurai lives under the weight of their promise. Every victory, every defeat, every hesitation echoes within their spirit, feeding or consuming the inner strength that sustains them.</p>
+			<h4>HONOR IS NOT PURITY</h4>
+			<p>Contrary to what many believe, a Samurai's honor does not coincide with moral virtue. Honor is consistency. It is the ability to remain true to one's Path even when it leads to cruel, ruthless, or morally questionable decisions.</p>
+			<p class="indent">For this reason, not all Samurai are heroes. Some are tools of tyrants, others inflexible judges, others still warriors who have chosen a Code founded on victory at any cost. As long as a Samurai follows their Path, they remain Samurai.</p>
+			<h4>THE RŌNIN: THOSE WHO HAVE BROKEN THE PATH</h4>
+			<p>When a Samurai denies their Code, betrays an oath, or acts purely for personal gain, their bond with the Path is broken. In that moment, they lose the right to call themselves Samurai.</p>
+			<p class="indent">These warriors are called Rōnin: masterless blades, unmoored spirits, individuals who retain martial skill but have lost their inner balance. Many Rōnin become mercenaries, bandits, or assassins. Others seek redemption, attempting to rebuild a personal Path. Some, instead, embrace the fall completely.</p>
+			<p class="indent">Among Samurai, Rōnin are often despised as traitors, feared for their unpredictability, and hunted as a living warning. <em>“A Rōnin still wields the blade. But the blade no longer recognizes them.”</em></p>
+			<h4>THE OATH OF A SAMURAI</h4>
+			<p>Every Samurai, regardless of the Path they will follow, makes an Oath. This oath is not necessarily spoken before witnesses, rulers, or deities. In many cases, it is never even voiced aloud. It is an inner promise, an act of will that binds the warrior's soul to their Path.</p>
+			<p class="indent">At the moment of the oath, the Samurai accepts an irrevocable truth: <em>“From this moment on, every one of my actions will carry weight.”</em></p>
+			<p class="indent"><strong><em>The Nature of the Oath.</em></strong> The Oath does not impose a universal code valid for all. Each Samurai defines their own Path through a few fundamental principles, which may include ideas such as loyalty, discipline, vengeance, protection, supremacy, sacrifice, or absolute self-control. What matters is not which principles are chosen, but the consistency with which they are followed.</p>
+			<p class="indent"><strong><em>Breaking the Oath.</em></strong> When a Samurai knowingly violates the principles they have chosen, something breaks. If the fracture is temporary, the Samurai may acknowledge the failure and seek redemption. If, instead, the Oath is deliberately renounced, the bond with the Path is severed completely, and a Rōnin is born. In rare cases, breaking an Oath is not a fall, but a liberation—translating into an increase in power fueled by rage, selfishness, or the will to dominate.</p>
+			<h4>BUSHIDŌ</h4>
+			<p>Bushidō is not a written law, nor a set of moral rules. It is the inner force born when a Samurai acts in perfect alignment with their Path: a form of spiritual resonance that gathers in the warrior's soul as they face danger, master their emotions, and accept the consequences of their choices.</p>
+			<p class="indent">Bushidō manifests only in those who have sworn an Oath and continue to follow it. Every action in harmony with one's Path strengthens this resonance, while hesitation, betrayal, or cowardice weakens it. A Rōnin deprived of the Path may instead fuel an unstable, corrosive Bushidō through rage, obsession, thirst for vengeance, or the will to dominate.</p>
+			<div class="sidebar">
+				<h5>CORE SAMURAI TRAITS</h5>
+				<table>
+					<tr><td><b>Primary Ability</b></td><td class="left">Strength or Dexterity</td></tr>
+					<tr><td><b>Hit Point Die</b></td><td class="left">D10 per Samurai level</td></tr>
+					<tr><td><b>Saving Throw Proficiencies</b></td><td class="left">Strength and Wisdom</td></tr>
+					<tr><td><b>Skill Proficiencies</b></td><td class="left"><i>Choose 2:</i> Athletics, Acrobatics, Intimidation, Perception, Survival, or History</td></tr>
+					<tr><td><b>Weapon Proficiencies</b></td><td class="left">Simple weapons and Martial weapons</td></tr>
+					<tr><td><b>Armor Training</b></td><td class="left">Light armor, Medium armor, and Shields</td></tr>
+					<tr><td><b>Tool Proficiencies</b></td><td class="left"><i>Choose 1:</i> Calligrapher's Supplies, Artisan's Tools (your choice), or one Gaming Set</td></tr>
+					<tr><td><b>Starting Equipment</b></td><td class="left"><i>Choose A or B:</i> (A) Leather Armor, 1 Simple Weapon, 1 Martial Weapon, Explorer's Pack, the tools with which you chose proficiency, and 15 GP; or (B) 100 GP</td></tr>
+				</table>
+			</div>
+			<h4>BECOMING A SAMURAI ...</h4>
+			<h5 style="margin-top:-2em">AS A LEVEL 1 CHARACTER</h5>
+			<ul style="margin-top:-1em; margin-bottom: 0.5em">
+				<li>Gain all the traits in the Core Samurai Traits table.</li>
+				<li>Gain the Samurai's level 1 features, which are listed in the Samurai Features table.</li>
+			</ul>
+			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
+			<ul style="margin-top:-1em">
+				<li>Gain the following traits from the Core Samurai Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light armor, Medium armor, and Shields.</li>
+				<li>Gain the Samurai's level 1 features, which are listed in the Samurai Features table.</li>
+			</ul>
+			<h5>SAMURAI FEATURES</h5>
+			<table class="class-features">
+				<thead>
+					<tr><td class="col-5">Level</td><td>Proficiency Bonus</td><td class="left">Class Features</td><td>Bushidō</td><td>Resolve</td></tr>
+				</thead>
+				<tr><td> 1</td><td>+2</td><td class="left">Fighting Style, Weapon Mastery, Oath</td><td>—</td><td>—</td></tr>
+				<tr><td> 2</td><td>+2</td><td class="left">Bushidō, Bushidō Techniques, Controlled Breath</td><td>2</td><td>—</td></tr>
+				<tr><td> 3</td><td>+2</td><td class="left">Samurai Art</td><td>3</td><td>—</td></tr>
+				<tr><td> 4</td><td>+2</td><td class="left">Ability Score Improvement</td><td>3</td><td>—</td></tr>
+				<tr><td> 5</td><td>+3</td><td class="left">Extra Attack, Refined Bushidō</td><td>4</td><td>—</td></tr>
+				<tr><td> 6</td><td>+3</td><td class="left">Unshakable Resolve</td><td>4</td><td>2</td></tr>
+				<tr><td> 7</td><td>+3</td><td class="left">Subclass Feature</td><td>4</td><td>2</td></tr>
+				<tr><td> 8</td><td>+3</td><td class="left">Ability Score Improvement</td><td>5</td><td>2</td></tr>
+				<tr><td> 9</td><td>+4</td><td class="left">Unbreakable Spirit</td><td>5</td><td>2</td></tr>
+				<tr><td>10</td><td>+4</td><td class="left">Enduring Bushidō</td><td>6</td><td>3</td></tr>
+				<tr><td>11</td><td>+4</td><td class="left">Subclass Feature</td><td>6</td><td>3</td></tr>
+				<tr><td>12</td><td>+4</td><td class="left">Ability Score Improvement</td><td>6</td><td>3</td></tr>
+				<tr><td>13</td><td>+5</td><td class="left">Extra Attack (2)</td><td>6</td><td>3</td></tr>
+				<tr><td>14</td><td>+5</td><td class="left">Body and Will as One</td><td>7</td><td>3</td></tr>
+				<tr><td>15</td><td>+5</td><td class="left">Subclass Feature</td><td>7</td><td>4</td></tr>
+				<tr><td>16</td><td>+5</td><td class="left">Ability Score Improvement</td><td>7</td><td>4</td></tr>
+				<tr><td>17</td><td>+6</td><td class="left">Supreme Mastery of the Path</td><td>8</td><td>4</td></tr>
+				<tr><td>18</td><td>+6</td><td class="left">Impenetrable Mind</td><td>8</td><td>4</td></tr>
+				<tr><td>19</td><td>+6</td><td class="left">Ability Score Improvement</td><td>8</td><td>4</td></tr>
+				<tr><td>20</td><td>+6</td><td class="left">Extra Attack (3), Incarnation of Bushidō</td><td>10</td><td>5</td></tr>
+			</table>
+			<h4>SAMURAI CLASS FEATURES</h4>
+			<p>As a Samurai, you gain the following class features when you reach the specified Samurai levels. These features are listed in the Samurai Features table.</p>
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_WEAPON_MASTERY" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_OATH" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_CONTROLLED_BREATH" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SAMURAI_ART" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_EXTRA_ATTACK" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_REFINED_BUSHIDO" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNSHAKABLE_RESOLVE" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNBREAKABLE_SPIRIT" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ENDURING_BUSHIDO" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BODY_AND_WILL_AS_ONE" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SUPREME_MASTERY_OF_THE_PATH" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_IMPENETRABLE_MIND" />
+			<div element="ID_CM_SAM_CLASS_FEATURE_SAMURAI_INCARNATION_OF_BUSHIDO" />
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Disciplined Warrior Bound to a Path of Unshakable Honor</set>
+			<set name="hd">d10</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_CM_SAM_MULTICLASS_SAMURAI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+			<grant type="Proficiency" id="ID_CM_SAM_PROFICIENCY_WEAPON_PROFICIENCY_SAMURAI_WEAPONS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_STRENGTH" requirements="!ID_CM_SAM_MULTICLASS_SAMURAI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_WISDOM" requirements="!ID_CM_SAM_MULTICLASS_SAMURAI" />
+			<select type="Proficiency" name="Skill Proficiency (Samurai)" supports="ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL|ID_PROFICIENCY_SKILL_HISTORY" number="2" requirements="!ID_CM_SAM_MULTICLASS_SAMURAI" />
+			<select type="Proficiency" name="Tool Proficiency (Samurai)" supports="Artisan tools||Gaming set" requirements="!ID_CM_SAM_MULTICLASS_SAMURAI" />
+
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE" level="1" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_WEAPON_MASTERY" level="1" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_OATH" level="1" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO" level="2" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO_TECHNIQUES" level="2" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_CONTROLLED_BREATH" level="2" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SAMURAI_ART" level="3" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_EXTRA_ATTACK" level="5" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_REFINED_BUSHIDO" level="5" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNSHAKABLE_RESOLVE" level="6" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNBREAKABLE_SPIRIT" level="9" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ENDURING_BUSHIDO" level="10" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BODY_AND_WILL_AS_ONE" level="14" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SUPREME_MASTERY_OF_THE_PATH" level="17" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_IMPENETRABLE_MIND" level="18" />
+			<grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_INCARNATION_OF_BUSHIDO" level="20" />
+		</rules>
+		<multiclass id="ID_CM_SAM_MULTICLASS_SAMURAI">
+			<prerequisite>Strength 13 or Dexterity 13</prerequisite>
+			<requirements>([str:13]||[dex:13])||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements>
+			<setters>
+				<set name="multiclass proficiencies">Martial weapons, Light armor, Medium armor, Shields</set>
+			</setters>
+			<rules>
+				<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" />
+			</rules>
+		</multiclass>
+	</element>
+
+	<element name="Level 1: Fighting Style" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_FIGHTING_STYLE</requirements>
+		<description>
+			<p>The Samurai has honed their martial talents through rigorous and methodical training.</p>
+			<p class="indent">You gain one Fighting Style of your choice from those available to martial classes, in addition to the following styles specific to the Samurai. Defense and Perfect Cut are especially common among Samurai, but not mandatory.</p>
+			<p class="indent">Whenever you gain a level in this class, you may replace the Fighting Style you chose with another Fighting Style available to you, representing the evolution of your Path or your approach to combat.</p>
+            <div class="reference">
+                <div element="ID_CM_SAM_FEAT_IMPECCABLE_STANCE" />
+                <div element="ID_CM_SAM_FEAT_PERFECT_CUT" />
+                <div element="ID_CM_SAM_FEAT_CONSTANT_VIGILANCE" />
+            </div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE" />
+			<select type="Feat" name="Fighting Style (Samurai 1)" supports="Fighting Style||CM Samurai Fighting Style" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Weapon Mastery" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_WEAPON_MASTERY">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_WEAPON_MASTERY</requirements>
+		<description>
+			<p><em>(If you are using the 2014 edition, you can ignore this feature and choose a second Fighting Style instead. This style cannot be replaced when gaining a new level in this class.)</em></p>
+			<p>The Samurai does not seek versatility, but perfection.</p>
+			<p class="indent">Choose one simple or martial weapon with which you are proficient. While you wield that weapon, you can use the Weapon Mastery property associated with it.</p>
+			<p class="indent">This bond represents absolute dedication: the Samurai studies their weapon, knowing its weight, balance, and responses as though it were part of their own body.</p>
+			<p class="indent">At the end of a long rest, you may change the weapon chosen, dedicating time to training and reflection. You never increase the number of weapons to which you can apply Weapon Mastery: your strength comes from loyalty to a single blade.</p>
+		</description>
+		<sheet alt="Weapon Mastery">
+			<description>After a Long Rest, swap your mastered weapon.</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Weapon Mastery (Samurai 1)" supports="Weapon Mastery" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Oath" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_OATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_OATH</requirements>
+		<description>
+			<p>The Samurai defines their Oath, a personal promise that establishes the fundamental principles of their Path.</p>
+			<p class="indent">The Oath does not impose a moral alignment, does not limit the player's choices, and acts as a narrative and mechanical anchor for Bushidō. As long as the Samurai acts in accordance with their Oath, their inner strength remains stable and ready to grow.</p>
+			<p class="indent"><strong><em>Oath Benefit.</em></strong> You gain proficiency in one skill of your choice; if you are already proficient in that skill, you instead gain Expertise. This represents the way the Samurai's Oath manifests outside combat, reflecting discipline, control, and consistency with their Path.</p>
+		</description>
+		<sheet alt="Oath">
+			<description>Keep your Oath to grow Bushidō.</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Oath Benefit" supports="Skill||Skill Expertise" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Bushidō" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BUSHIDO</requirements>
+		<description>
+			<p>The Samurai's discipline, training, and loyalty to their Path allow them to harness an extraordinary inner force: Bushidō.</p>
+			<p class="indent">This force is represented by Bushidō Points. The number of Bushidō Points you have is determined by your level in this class, as shown in the Bushidō column of the Samurai Features table.</p>
+			<p class="indent">Bushidō Points can be spent to activate Bushidō Techniques, martial maneuvers that reflect absolute focus, control of breath, and unwavering determination.</p>
+			<p class="indent">As long as the Samurai remains true to their Oath, their inner strength continues to grow. If the Oath is deliberately broken, recovery of Bushidō Points is at the Dungeon Master's discretion.</p>
+			<p class="indent">When you spend one or more Bushidō Points, those points are unavailable until you finish a short or long rest, at the end of which you recover all expended Bushidō Points.</p>
+			<p class="indent">Bushidō is not magic and does not require concentration in the traditional sense, but it represents intense mental and physical exertion that cannot be sustained indefinitely.</p>
+		</description>
+		<sheet alt="Bushidō" usage="{{bushido:points}}/Short Rest">
+			<description>BP = BP. Save DC {{bushido:dc}}.</description>
+			<description level="10">BP = BP. Save DC {{bushido:dc}}. At 0 BP, regain 1 on initiative.</description>
+			<description level="20">BP = BP. Save DC {{bushido:dc}}. Refill on initiative.</description>
+		</sheet>
+		<rules>
+			<stat name="bushido:points" value="2" bonus="base" />
+			<stat name="bushido:points" value="3" level="3" bonus="base" />
+			<stat name="bushido:points" value="4" level="5" bonus="base" />
+			<stat name="bushido:points" value="5" level="8" bonus="base" />
+			<stat name="bushido:points" value="6" level="10" bonus="base" />
+			<stat name="bushido:points" value="7" level="14" bonus="base" />
+			<stat name="bushido:points" value="8" level="17" bonus="base" />
+			<stat name="bushido:points" value="10" level="20" bonus="base" />
+
+			<stat name="bushido:dc" value="8" />
+			<stat name="bushido:dc" value="proficiency" />
+			<stat name="bushido:dc" value="wisdom:modifier" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Bushidō Techniques" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>At 2nd level, you learn three Bushidō Techniques, described below. These techniques represent the fundamental applications of the Path and are common to all Samurai, regardless of the Art they later follow.</p>
+			<p class="indent">If a Bushidō Technique requires a target to make a saving throw, the saving throw DC equals: <strong>8 + your proficiency bonus + your Wisdom modifier</strong>.</p>
+			<p class="indent"><strong><em>Decisive Strike (Cost: 1 Bushidō Point).</em></strong> When you hit a creature with a melee weapon attack, you can spend 1 Bushidō Point to reroll all the attack's damage dice and choose whether to use the new result.</p>
+			<p class="indent"><strong><em>Unyielding Guard (Cost: 1 Bushidō Point – Reaction).</em></strong> When a creature you can see hits you with a melee attack, you can use your Reaction and spend 1 Bushidō Point to halve the damage you take from that attack.</p>
+			<p class="indent"><strong><em>Impetuous Surge (Cost: 2 Bushidō Points).</em></strong> When you take the Attack action on your turn, you can spend 2 Bushidō Points to gain Advantage on the first attack you make as part of that action. If that attack hits, you can immediately move up to 10 feet without provoking opportunity attacks.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_DECISIVE_STRIKE" />
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_UNYIELDING_GUARD" />
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_IMPETUOUS_SURGE" />
+		</rules>
+	</element>
+	<element name="Decisive Strike" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_DECISIVE_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a melee weapon attack, you can spend 1 Bushidō Point to reroll all the attack's damage dice and choose whether to use the new result.</p>
+		</description>
+		<sheet usage="1 BP">
+			<description>Melee weapon hit: reroll all damage dice. Choose either total.</description>
+		</sheet>
+	</element>
+	<element name="Unyielding Guard" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_UNYIELDING_GUARD">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point – Reaction</em></p>
+			<p>When a creature you can see hits you with a melee attack, you can use your Reaction and spend 1 Bushidō Point to halve the damage you take from that attack.</p>
+		</description>
+		<sheet action="Reaction" usage="1 BP">
+			<description>Melee hit by a visible attacker: halve damage.</description>
+		</sheet>
+	</element>
+	<element name="Impetuous Surge" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_IMPETUOUS_SURGE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points</em></p>
+			<p>When you take the Attack action on your turn, you can spend 2 Bushidō Points to gain Advantage on the first attack you make as part of that action.</p>
+			<p class="indent">If that attack hits, you can immediately move up to 10 feet without provoking opportunity attacks.</p>
+		</description>
+		<sheet usage="2 BP">
+			<description>Attack action: Adv on first attack. On hit, immediately move up to 10 ft without provoking.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Controlled Breath" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_CONTROLLED_BREATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_CONTROLLED_BREATH</requirements>
+		<description>
+			<p>The Samurai's training allows them to maintain clarity and precision even under extreme pressure.</p>
+			<p class="indent">When you start your turn with half or fewer of your hit point maximum, you can add your Wisdom bonus (minimum +1) to the next saving throw you make that turn. This benefit can be applied only once per turn.</p>
+		</description>
+		<sheet alt="Controlled Breath" usage="1/Turn">
+			<description>Start turn at half HP or less: +{{controlled breath:bonus}} to your next save this turn.</description>
+		</sheet>
+		<rules>
+			<stat name="controlled breath:bonus" value="1" bonus="base" />
+			<stat name="controlled breath:bonus" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Samurai Art" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SAMURAI_ART">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_SAMURAI_ART</requirements>
+		<description>
+			<p>The Samurai chooses an Art, a martial discipline that represents the way they interpret the Path and channel Bushidō.</p>
+			<p class="indent">The choice of Art reflects: the Samurai's relationship with their weapon, their approach to combat, and the form their inner strength takes. Once chosen, the Art cannot be changed.</p>
+			<p class="indent">Samurai Arts grant features at 3rd, 7th, 11th, and 15th level, unless otherwise noted.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Samurai Art" supports="Samurai Art||Samurai Subclass" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ABILITY_SCORE_IMPROVEMENT">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_ABILITY_SCORE_IMPROVEMENT</requirements>
+		<compendium display="false" />
+		<description>
+			<p>You increase one ability score of your choice by 2, or you increase two ability scores of your choice by 1. Alternatively, you may forgo this Ability Score Improvement and gain a Feat instead (or an Epic Boon at 19th level if you are playing 5.5e). You gain this feature again at 8th, 12th, 16th, and 19th level in this class.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Samurai 4)" level="4" />
+			<select type="Feat" name="Ability Score Improvement (Samurai 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Samurai 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Samurai 16)" level="16" />
+			<select type="Feat" name="Ability Score Improvement (Samurai 19)" level="19" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_EXTRA_ATTACK">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_EXTRA_ATTACK</requirements>
+		<description>
+			<p>Beginning at 5th level, when you take the Attack action on your turn, you can make two attacks instead of one. At 13th level, you can make three attacks, and at 20th level, four attacks.</p>
+			<p class="indent">This benefit represents the maturation of the Samurai's technique, who no longer relies on isolated single strikes, but can maintain constant pressure without losing control or precision.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" level="5" bonus="extra attack" />
+			<stat name="extra attack:count" value="3" level="13" bonus="extra attack" />
+			<stat name="extra attack:count" value="4" level="20" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Refined Bushidō" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_REFINED_BUSHIDO">
+		<requirements>!(ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_REFINED_BUSHIDO||ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_SUPREME_MASTERY_OF_THE_PATH)</requirements>
+		<description>
+			<p>Your understanding of the Path deepens, making your Bushidō more stable and more incisive.</p>
+			<p class="indent">Once per turn, when you use a Bushidō Technique, you can gain Advantage on one attack roll you make before the end of the turn, or gain a +1 bonus to AC until the start of your next turn (your choice).</p>
+			<p class="indent">This benefit represents the growing synergy between martial experience and inner strength.</p>
+		</description>
+		<sheet alt="Refined Bushidō" usage="1/Turn">
+			<description>Use a technique: Adv on one attack this turn or +1 AC until your next turn starts.</description>
+			<description level="17">First BP spent each turn: Adv on the technique's attack or +2 AC until your next turn starts.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Unshakable Resolve" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNSHAKABLE_RESOLVE">
+		<requirements>!(ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_UNSHAKABLE_RESOLVE||ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BODY_AND_WILL_AS_ONE)</requirements>
+		<description>
+			<p>Starting at 6th level, you gain access to a second resource, Resolve, which represents your ability to brace yourself within your Path and keep fighting despite pain.</p>
+			<p class="indent">Resolve is a limited and powerful resource, distinct from Bushidō. Your maximum number of Resolve uses is shown in the Samurai Features table. You regain all expended uses when you finish a long rest.</p>
+			<p class="indent">As a bonus action, you can spend 1 use of Resolve to gain Temporary Hit Points: roll a number of d6 equal to your proficiency bonus and gain Temporary Hit Points equal to the total rolled + your Wisdom modifier.</p>
+			<p class="indent">These Temporary Hit Points last for 1 minute. You cannot use this feature while you are Incapacitated.</p>
+		</description>
+		<sheet alt="Unshakable Resolve" action="Bonus Action" usage="{{resolve:uses}}/Long Rest">
+			<description>Gain {{proficiency}}d6+{{wisdom:modifier}} temp HP for 1 min unless Incapacitated.</description>
+			<description level="14">Gain {{proficiency}}d6+{{wisdom:modifier}} temp HP for 1 min unless Incapacitated. While they last, resist Psychic and bludgeoning, piercing or slashing from nonmagical attacks.</description>
+			<description level="20">Gain {{proficiency}}d6+{{wisdom:modifier}} temp HP (min 4 per die) for 1 min unless Incapacitated. While they last, resist Psychic and bludgeoning, piercing or slashing from nonmagical attacks.</description>
+		</sheet>
+		<rules>
+			<stat name="resolve:uses" value="2" bonus="base" />
+			<stat name="resolve:uses" value="3" level="10" bonus="base" />
+			<stat name="resolve:uses" value="4" level="15" bonus="base" />
+			<stat name="resolve:uses" value="5" level="20" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Unbreakable Spirit" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_UNBREAKABLE_SPIRIT">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_UNBREAKABLE_SPIRIT</requirements>
+		<description>
+			<p>Your mind has been tempered by discipline and conflict.</p>
+			<p class="indent">You gain proficiency in Charisma saving throws. In addition, when you fail a saving throw against being Charmed or Frightened, you can spend 1 Bushidō Point to reroll the save and must use the new result.</p>
+		</description>
+		<sheet alt="Unbreakable Spirit" usage="1 BP">
+			<description>Reroll a failed save vs Charmed or Frightened. Keep new roll.</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Enduring Bushidō" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_ENDURING_BUSHIDO">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_ENDURING_BUSHIDO</requirements>
+		<description>
+			<p>Your Path does not break easily. When you roll Initiative and have no Bushidō Points remaining, you immediately regain 1 Bushidō Point.</p>
+			<p class="indent">In addition, you learn new ways to channel your Bushidō:</p>
+			<p class="indent"><strong><em>Constant Pressure (Cost: 1 Bushidō Point).</em></strong> When you hit a creature with a melee weapon attack, you can spend 1 Bushidō Point to reduce its speed by 10 feet until the start of your next turn.</p>
+			<p class="indent"><strong><em>Intercepting Blade (Cost: 1 Bushidō Point – Reaction).</em></strong> When a creature within 5 feet of you makes a melee attack roll against an ally, you can use your Reaction and spend 1 Bushidō Point to impose disAdvantage on that attack. You must declare the use of this technique before damage is rolled.</p>
+			<p class="indent"><strong><em>Eye of the Storm (Cost: 2 Bushidō Points – Bonus Action).</em></strong> As a bonus action, you can spend 2 Bushidō Points to assume a defensive stance until the start of your next turn. Until then, creatures have disAdvantage on attack rolls against you, unless you are Incapacitated.</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_CONSTANT_PRESSURE" />
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_INTERCEPTING_BLADE" />
+            <grant type="Class Feature" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_EYE_OF_THE_STORM" />
+		</rules>
+	</element>
+	<element name="Constant Pressure" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_CONSTANT_PRESSURE">
+		<supports>CM Bushido Constant Pressure</supports>
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a melee weapon attack, you can spend 1 Bushidō Point to reduce its speed by 10 feet until the start of your next turn.</p>
+		</description>
+		<sheet usage="1 BP">
+			<description>Melee weapon hit: −10 ft Speed until your next turn starts.</description>
+		</sheet>
+	</element>
+	<element name="Intercepting Blade" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_INTERCEPTING_BLADE">
+		<supports>CM Bushido Intercepting Blade</supports>
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point – Reaction</em></p>
+			<p>When a creature within 5 feet of you makes a melee attack roll against an ally, you can use your Reaction and spend 1 Bushidō Point to impose disAdvantage on that attack. You must declare the use of this technique before damage is rolled.</p>
+		</description>
+		<sheet action="Reaction" usage="1 BP">
+			<description>Attacker within 5 ft targets ally in melee: impose Disadv before damage roll.</description>
+		</sheet>
+	</element>
+	<element name="Eye of the Storm" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_TECHNIQUE_EYE_OF_THE_STORM">
+		<supports>CM Bushido Eye of the Storm</supports>
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points – Bonus Action</em></p>
+			<p>As a bonus action, you can spend 2 Bushidō Points to assume a defensive stance until the start of your next turn. Until then, creatures have disAdvantage on attack rolls against you, unless you are Incapacitated.</p>
+		</description>
+		<sheet action="Bonus Action" usage="2 BP">
+			<description>Attacks vs you have Disadv until your next turn starts unless you're Incapacitated.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Body and Will as One" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_BODY_AND_WILL_AS_ONE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BODY_AND_WILL_AS_ONE</requirements>
+		<description>
+			<p>Your discipline permeates every fiber of your being.</p>
+			<p class="indent">While you have Temporary Hit Points gained through Unshakable Resolve, you have Resistance to Psychic damage and to Bludgeoning, Piercing, and Slashing damage from nonmagical attacks.</p>
+			<p class="indent">This Resistance ends immediately if you no longer have Temporary Hit Points gained in this way.</p>
+		</description>
+        <sheet display="false" />
+	</element>
+
+	<element name="Level 17: Supreme Mastery of the Path" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_SUPREME_MASTERY_OF_THE_PATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_SUPREME_MASTERY_OF_THE_PATH</requirements>
+		<description>
+			<p>Your connection to Bushidō is total. The first time each turn that you spend Bushidō Points, you gain one of the following benefits:</p>
+			<ul>
+				<li>Gain Advantage on the attack roll of the attack triggered by the Technique.</li>
+				<li>Gain a +2 bonus to AC until the start of your next turn.</li>
+			</ul>
+		</description>
+        <sheet display="false" />
+	</element>
+
+	<element name="Level 18: Impenetrable Mind" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_IMPENETRABLE_MIND">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_IMPENETRABLE_MIND</requirements>
+		<description>
+			<p>Your discipline has sealed every opening in your will. You gain immunity to the Charmed and Frightened conditions.</p>
+			<p class="indent">In addition, you have Advantage on saving throws against spells and effects that would read your thoughts or take control of your actions against your will. Your mind cannot be easily violated or bent, even by the subtlest magic.</p>
+		</description>
+		<sheet alt="Impenetrable Mind">
+			<description>Immune to Charmed and Frightened. Adv on saves vs mind reading or forced actions.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Incarnation of Bushidō" type="Class Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_CLASS_FEATURE_SAMURAI_INCARNATION_OF_BUSHIDO">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_INCARNATION_OF_BUSHIDO</requirements>
+		<description>
+			<p>You have attained the perfection of discipline. When you roll Initiative, you regain all your Bushidō Points.</p>
+			<p class="indent">In addition, when you use Unshakable Resolve, you treat each die as though it rolled at least a 4.</p>
+			<p class="indent">The Path is no longer something you follow. It is what you are.</p>
+		</description>
+        <sheet display="false" />
+	</element>
+
+	<!-- Feature Replacement Grants -->
+	<element name="Fighting Style Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_FIGHTING_STYLE" />
+	<element name="Weapon Mastery Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_WEAPON_MASTERY" />
+	<element name="Oath Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_OATH" />
+	<element name="Bushidō Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BUSHIDO" />
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BUSHIDO_TECHNIQUES" />
+	<element name="Decisive Strike Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_DECISIVE_STRIKE" />
+	<element name="Unyielding Guard Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_UNYIELDING_GUARD" />
+	<element name="Impetuous Surge Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_IMPETUOUS_SURGE" />
+	<element name="Controlled Breath Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_CONTROLLED_BREATH" />
+	<element name="Samurai Art Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_SAMURAI_ART" />
+	<element name="Ability Score Improvement Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_ABILITY_SCORE_IMPROVEMENT" />
+	<element name="Extra Attack Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_EXTRA_ATTACK" />
+	<element name="Refined Bushidō Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_REFINED_BUSHIDO" />
+	<element name="Unshakable Resolve Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_UNSHAKABLE_RESOLVE" />
+	<element name="Unbreakable Spirit Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_UNBREAKABLE_SPIRIT" />
+	<element name="Enduring Bushidō Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_ENDURING_BUSHIDO" />
+	<element name="Constant Pressure Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_CONSTANT_PRESSURE" />
+	<element name="Intercepting Blade Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_INTERCEPTING_BLADE" />
+	<element name="Eye of the Storm Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_TECHNIQUE_EYE_OF_THE_STORM" />
+	<element name="Body and Will as One Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_BODY_AND_WILL_AS_ONE" />
+	<element name="Supreme Mastery of the Path Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_SUPREME_MASTERY_OF_THE_PATH" />
+	<element name="Impenetrable Mind Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_IMPENETRABLE_MIND" />
+	<element name="Incarnation of Bushidō Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SAMURAI_INCARNATION_OF_BUSHIDO" />
+
+    <!-- Fighting Styles -->
+    
+	<element name="Impeccable Stance" type="Feat" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_FEAT_IMPECCABLE_STANCE">
+		<supports>CM Samurai Fighting Style</supports>
+		<requirements>ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Samurai Class</prerequisite>
+		<description>
+			<p>While you are wielding a melee weapon with two hands, you gain a +1 bonus to Armor Class. In addition, you have Advantage on saving throws made to avoid being pushed, pulled, or knocked prone against your will.</p>
+		</description>
+		<sheet>
+			<description>Melee weapon in both hands: +1 AC. Adv on saves vs push, pull or knockdown.</description>
+		</sheet>
+		<rules>
+			<stat name="ac:misc" value="1" bonus="fighting style" alt="Impeccable Stance" />
+		</rules>
+	</element>
+	<element name="Perfect Cut" type="Feat" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_FE	AT_PERFECT_CUT">
+		<supports>CM Samurai Fighting Style</supports>
+		<requirements>ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Samurai Class</prerequisite>
+		<description>
+			<p>Once per turn, when you make a melee attack with a weapon, you can gain a +1 bonus to the attack roll and a +1 bonus to the damage roll of that attack. You must declare the use of this benefit before making the attack roll.</p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>Before melee weapon roll: +1 to hit and damage.</description>
+		</sheet>
+	</element>
+	<element name="Constant Vigilance" type="Feat" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_FEAT_CONSTANT_VIGILANCE">
+		<supports>CM Samurai Fighting Style</supports>
+		<requirements>ID_CM_SAM_CLASS_FEATURE_SAMURAI_FIGHTING_STYLE||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Samurai Class</prerequisite>
+		<description>
+			<p>You gain proficiency in Perception. If you already have proficiency in Perception, you gain Expertise in that skill. In addition, you can't be surprised while you are conscious, unless you are Incapacitated.</p>
+		</description>
+		<sheet>
+			<description>Can't be surprised while conscious unless Incapacitated.</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_PROFICIENCY_SKILL_OR_DOUBLE_PERCEPTION" />
+		</rules>
+	</element>
+
+</elements>

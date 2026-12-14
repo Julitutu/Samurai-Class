@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of the Wandering Flame</name>
+		<description>The Art of the Wandering Flame subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-wanderingflame.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-wanderingflame.xml" />
+		</update>
+	</info>
+
+	<element name="Art of the Wandering Flame" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_WANDERING_FLAME">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>Some Samurai do not entrust their Path to steel alone. The Wandering Flame is the art of those who have learned to listen to the invisible heat vibrating between spirit and matter. Their blade does not burn the body alone: it burns intent, fear, and will.</p>
+			<p class="indent">This Art is ideal for those who wish to portray a Samurai with a mystical touch, capable of weaving martial strikes and spiritual power together without ever becoming a full spellcaster.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INNER_FLAME" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SPIRITUAL_SPARK" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SUFFOCATING_HEAT" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_LINGERING_FLAME" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_FORBIDDEN_TECHNIQUE" />
+			<p class="flavor">"The Black Flame leaves no ash. It leaves silence."<br/>— Master Jin Kurogane</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INNER_FLAME" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SPIRITUAL_SPARK" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SUFFOCATING_HEAT" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_LINGERING_FLAME" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_FORBIDDEN_TECHNIQUE" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INDIGO_FIRE_BLADE" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_GUARDIAN_FLAME" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_WHITE_FLAME_TECHNIQUE" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="wandering flame:wis" value="1" bonus="base" />
+			<stat name="wandering flame:wis" value="wisdom:modifier" bonus="base" />
+
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INDIGO_FIRE_BLADE" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_GUARDIAN_FLAME" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_WHITE_FLAME_TECHNIQUE" />
+		</rules>
+	</element>
+
+	<element name="Indigo Fire Blade" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INDIGO_FIRE_BLADE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a melee weapon attack, you can spend 1 Bushidō Point to deal an extra 1d6 fire damage.</p>
+		</description>
+		<sheet alt="Indigo Fire Blade" usage="1 BP">
+			<description>Melee weapon hit: +1d6 Fire.</description>
+		</sheet>
+	</element>
+
+	<element name="Guardian Flame" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_GUARDIAN_FLAME">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When a creature makes an attack roll against you, you can impose disadvantage on that attack roll. If the attack misses, the creature takes fire damage equal to your Wisdom modifier.</p>
+		</description>
+		<sheet alt="Guardian Flame" usage="1 BP">
+			<description>Impose Disadv on an attack vs you. Miss: attacker takes {{wisdom:modifier}} Fire.</description>
+		</sheet>
+	</element>
+
+	<element name="White Flame Technique" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_WHITE_FLAME_TECHNIQUE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points - Action</em></p>
+			<p>You focus your spiritual energy into an eruption of unnatural cold.</p>
+			<p class="indent">As an action, you can spend 2 Bushidō Points to unleash a wave of spiritual flames in a 10-foot radius around you. Each creature in the area must make a Dexterity saving throw against a DC equal to: 8 + your proficiency bonus + your Wisdom modifier. A creature takes 3d6 cold damage on a failed save, or half as much damage on a successful one.</p>
+		</description>
+		<sheet alt="White Flame Technique" action="Action" usage="2 BP">
+			<description>All within 10 ft of you: 3d6 Cold, DC {{bushido:dc}} Dex save for half.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Inner Flame" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_INNER_FLAME">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_INNER_FLAME</requirements>
+		<description>
+			<p>You gain resistance to fire damage.</p>
+			<p class="indent">In addition, you can choose to wreathe your blade in indigo firelight for 10 minutes, shedding bright light for 10 feet and dim light for an additional 10 feet.</p>
+		</description>
+		<sheet alt="Inner Flame">
+			<description>Light blade for 10 min: 10 ft bright + 10 ft dim.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spiritual Spark" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SPIRITUAL_SPARK">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_SPIRITUAL_SPARK</requirements>
+		<description>
+			<p>You learn three cantrips of your choice from the Wizard or Cleric spell list. Wisdom is your spellcasting ability for these cantrips.</p>
+			<p class="indent">You can replace one of these cantrips whenever you gain a level in this class.</p>
+		</description>
+		<sheet alt="Spiritual Spark">
+			<description>Each Samurai level: swap 1 Spark cantrip for a Wizard or Cleric cantrip.</description>
+		</sheet>
+		<spellcasting name="Wandering Flame" ability="Wisdom" allowReplace="true">
+			<list>Wizard</list>
+			<list>Cleric</list>
+		</spellcasting>
+		<rules>
+			<select type="Spell" name="Cantrip (Spiritual Spark)" supports="0, (Wizard||Cleric)" number="3" spellcasting="Wandering Flame" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Suffocating Heat" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_SUFFOCATING_HEAT">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_SUFFOCATING_HEAT</requirements>
+		<description>
+			<p>Your presence radiates a spiritual heat that oppresses those who draw near.</p>
+			<p class="indent">When a hostile creature within 10 feet of you starts its turn there, you can deal fire damage to it equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">If the creature takes this damage, its speed is reduced by 10 feet until the end of the turn.</p>
+		</description>
+		<sheet alt="Suffocating Heat">
+			<description>Foe starts turn within 10 ft: deal {{wandering flame:wis}} Fire. If damaged, −10 ft Speed this turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Lingering Flame" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_LINGERING_FLAME">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_LINGERING_FLAME</requirements>
+		<description>
+			<p>Your flames do not die out easily.</p>
+			<p class="indent">When you deal fire damage with a melee attack, you can choose to wreathe the creature hit in a spiritual flame. At the start of each of that creature's turns, it takes fire damage equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">On its turn, the creature can use an action to make a Constitution saving throw against a DC equal to: 8 + your proficiency bonus + your Wisdom modifier. On a success, the effect ends.</p>
+			<p class="indent">The flame lasts for up to 1 minute.</p>
+			<p class="indent">You can use this feature a number of times equal to your proficiency bonus per short rest.</p>
+		</description>
+		<sheet alt="Lingering Flame" usage="{{proficiency}}/Short Rest">
+			<description>Melee Fire damage: ignite for up to 1 min. Target takes {{wandering flame:wis}} Fire at start of its turns. Action: DC {{bushido:dc}} Con save to end.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Forbidden Technique of the Black Flame" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_WANDERING_FLAME_FORBIDDEN_TECHNIQUE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_FORBIDDEN_TECHNIQUE</requirements>
+		<description>
+			<p>You have learned an ancient technique that few dare invoke: a flame that gives off no heat, but consumes the spirit.</p>
+			<p class="indent">Once per turn, when you hit a creature with a melee attack, you can invoke the Black Flame.</p>
+			<p class="indent">The target must make a Wisdom saving throw against a DC equal to: 8 + your proficiency bonus + your Wisdom modifier</p>
+			<p class="indent">On a failed save:</p>
+			<ul>
+				<li>the attack deals an extra 4d6 force damage</li>
+				<li>the target can't regain hit points until the start of your next turn</li>
+			</ul>
+			<p class="indent">On a successful save, it takes half the extra damage and suffers no secondary effect.</p>
+			<p class="indent">After using this technique, you take necrotic damage equal to your Wisdom modifier; this damage ignores resistances and immunities.</p>
+		</description>
+		<sheet alt="Forbidden Technique of the Black Flame" usage="1/Turn">
+			<description>Melee hit: DC {{bushido:dc}} Wis save or +4d6 Force and no healing until your next turn starts. Save: half bonus damage only. Either way, take {{wisdom:modifier}} Necrotic (can't be prevented, resisted or ignored).</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_BUSHIDO_TECHNIQUES" />
+	<element name="Inner Flame Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_INNER_FLAME" />
+	<element name="Spiritual Spark Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_SPIRITUAL_SPARK" />
+	<element name="Suffocating Heat Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_SUFFOCATING_HEAT" />
+	<element name="Lingering Flame Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_LINGERING_FLAME" />
+	<element name="Forbidden Technique of the Black Flame Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_WANDERING_FLAME_FORBIDDEN_TECHNIQUE" />
+
+</elements>

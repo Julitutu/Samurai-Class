@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of the Silent Bow</name>
+		<description>The Art of the Silent Bow subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-silentbow.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-silentbow.xml" />
+		</update>
+	</info>
+
+	<element name="Art of the Silent Bow" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_SILENT_BOW">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>Some Samurai, instead of seeking close combat, learn to strike from afar, where the noise of battle fades and only the breath remains. Every arrow is loosed with lethal precision, and every shot is decided before the bow is even drawn.</p>
+			<p class="indent">For these Samurai, the bow is not a weapon, but an extension of their will.</p>
+			<p class="indent">They do not aim at the target. They aim at the moment to strike it.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_STILL_BREATH" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_AMMUNITION_OF_THE_PATH" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_SEVERING_STEP" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_VOLLEY_OF_SHOTS" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PIERCING_SHOT" />
+			<p class="flavor">"One arrow is enough. The others are only for the audience"<br/>— Hikari the Silent</p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_STILL_BREATH" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_AMMUNITION_OF_THE_PATH" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_SEVERING_STEP" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_VOLLEY_OF_SHOTS" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PIERCING_SHOT" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PERFECT_CENTER" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_GUIDED_ARROW" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_MOVING_SHOT" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="silent bow:wis" value="1" bonus="base" />
+			<stat name="silent bow:wis" value="wisdom:modifier" bonus="base" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PERFECT_CENTER" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_GUIDED_ARROW" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_MOVING_SHOT" />
+		</rules>
+	</element>
+
+	<element name="Perfect Center" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PERFECT_CENTER">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you make a ranged weapon attack, you can treat the result of the d20 roll as if it were a 10 (before modifiers).</p>
+		</description>
+		<sheet alt="Perfect Center" usage="1 BP">
+			<description>Ranged weapon attack: use 10 for the d20.</description>
+		</sheet>
+	</element>
+
+	<element name="Guided Arrow" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_GUIDED_ARROW">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a ranged weapon attack, you can spend 1 Bushidō Point to deal extra damage equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">In addition, this attack ignores half cover and three-quarters cover.</p>
+		</description>
+		<sheet alt="Guided Arrow" usage="1 BP">
+			<description>Ranged weapon: ignore ½ and ¾ cover. +{{silent bow:wis}} damage on hit.</description>
+		</sheet>
+	</element>
+
+	<element name="Moving Shot" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_MOVING_SHOT">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points</em></p>
+			<p>When you take the Attack action with a ranged weapon, you can move up to half your speed without provoking opportunity attacks.</p>
+		</description>
+		<sheet alt="Moving Shot" usage="2 BP">
+			<description>Ranged weapon Attack action: move up to half Speed without provoking.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Still Breath" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_STILL_BREATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_STILL_BREATH</requirements>
+		<description>
+			<p>You have learned to synchronize your breath with the release of the arrow.</p>
+			<p class="indent">When you make a ranged weapon attack, you can add your Wisdom modifier to the attack roll.</p>
+			<p class="indent">You can use this feature a number of times equal to your Wisdom modifier (minimum 1) per short rest.</p>
+		</description>
+		<sheet alt="Still Breath" usage="{{silent bow:wis}}/Short Rest">
+			<description>+{{wisdom:modifier}} to a ranged weapon attack roll.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Ammunition of the Path" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_AMMUNITION_OF_THE_PATH">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_AMMUNITION_OF_THE_PATH</requirements>
+		<description>
+			<p>You have learned to infuse your ammunition with discipline and precision through preparation rituals.</p>
+			<p class="indent">At the end of a long rest, you can create a number of arrows equal to your proficiency bonus.</p>
+			<p class="indent">Arrows created in this way are considered magical and grant a +1 bonus to attack rolls and damage rolls when used.</p>
+			<p class="indent">The arrows lose these properties at the end of your next long rest or after they are fired.</p>
+		</description>
+		<sheet alt="Ammunition of the Path">
+			<description>Long Rest: make {{proficiency}} magic arrows (+1 to hit and damage). Magic ends on firing or next Long Rest.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Severing Step" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_SEVERING_STEP">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_SEVERING_STEP</requirements>
+		<description>
+			<p>When you hit a creature with a ranged weapon attack, its speed is reduced by 5 feet until the end of its next turn.</p>
+			<p class="indent">In addition, when you make a ranged attack against a creature whose speed is reduced or that is affected by an effect that limits its movement, you deal extra damage equal to your Wisdom modifier (minimum 1). This extra damage can be applied only once per turn.</p>
+		</description>
+		<sheet alt="Severing Step">
+			<description>Ranged weapon hit: −5 ft Speed through target's next turn. 1/turn: +{{silent bow:wis}} ranged damage vs targets with reduced Speed or restricted movement.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Volley of Shots" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_VOLLEY_OF_SHOTS">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_VOLLEY_OF_SHOTS</requirements>
+		<description>
+			<p>As an Attack action, you can forgo all your attacks to unleash a volley at a point you can see within your weapon's range.</p>
+			<p class="indent">Choose a point within range: all hostile creatures within 10 feet of that point are targeted.</p>
+			<p class="indent">Make a separate attack roll for each target.</p>
+			<p class="indent">This attack ignores half cover and three-quarters cover.</p>
+		</description>
+		<sheet alt="Volley of Shots" action="Action">
+			<description>Attack action, replace all attacks. Pick visible point in range. Roll separately vs each foe within 10 ft of it. Ignore ½ and ¾ cover.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Piercing Shot" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_SILENT_BOW_PIERCING_SHOT">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_PIERCING_SHOT</requirements>
+		<description>
+			<p>You have learned to loose a shot so precise that it pierces multiple targets along a single trajectory.</p>
+			<p class="indent">When you take the Attack action, you can replace one of your attacks and spend 3 Bushidō Points to make a Piercing Shot.</p>
+			<p class="indent">Choose a line up to your weapon's normal range and 5 feet wide, originating from you.</p>
+			<p class="indent">Each creature in the line must make a Dexterity saving throw against a DC equal to: 8 + your proficiency bonus + your Wisdom modifier.</p>
+			<p class="indent">On a failed save, a creature takes the normal damage of your ranged weapon; on a success, it takes half as much damage.</p>
+		</description>
+		<sheet alt="Piercing Shot" usage="3 BP">
+			<description>Attack action, replace 1 attack: 5-ft-wide line out to normal range. All in line take weapon damage, DC {{bushido:dc}} Dex save for half.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_BUSHIDO_TECHNIQUES" />
+	<element name="Still Breath Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_STILL_BREATH" />
+	<element name="Ammunition of the Path Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_AMMUNITION_OF_THE_PATH" />
+	<element name="Severing Step Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_SEVERING_STEP" />
+	<element name="Volley of Shots Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_VOLLEY_OF_SHOTS" />
+	<element name="Piercing Shot Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_SILENT_BOW_PIERCING_SHOT" />
+
+</elements>

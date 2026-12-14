@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Art of the Gentle Blade</name>
+		<description>The Art of the Gentle Blade subclass for the Samurai from Chroniclemaker: Samurai Class.</description>
+		<author>Chroniclemaker</author>
+		<update version="0.0.1">
+			<file name="samurai-gentleblade.xml" url="https://raw.githubusercontent.com/Julitutu/Samurai-Class/refs/heads/main/samurai-gentleblade.xml" />
+		</update>
+	</info>
+
+	<element name="Art of the Gentle Blade" type="Archetype" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_SAMURAI_GENTLE_BLADE">
+		<supports>Samurai Art</supports>
+		<description>
+			<p>Some Samurai have seen too much blood, others have committed deeds no oath can erase, and still others have simply decided that the Path is not about killing… but about choosing when not to.</p>
+			<p class="indent">These warriors still fight to protect the ideals they hold dear, and their movements are precise, controlled, and measured.</p>
+			<p class="indent">They are not less dangerous. They are more aware.</p>
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BUSHIDO_TECHNIQUES" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RESTRAINING_THE_IMPULSE" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_OATH_OF_NOT_KILLING" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RELENTLESS_SPIRIT" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_DECISIVE_BLOW" />
+			<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PATH_OF_REDEMPTION" />
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BUSHIDO_TECHNIQUES" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RESTRAINING_THE_IMPULSE" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_OATH_OF_NOT_KILLING" level="3" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RELENTLESS_SPIRIT" level="7" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_DECISIVE_BLOW" level="11" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PATH_OF_REDEMPTION" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bushidō Techniques" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BUSHIDO_TECHNIQUES">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_BUSHIDO_TECHNIQUES</requirements>
+		<description>
+			<p>When you choose this Art, you learn the following Bushidō Techniques.</p>
+			<div class="reference">
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PERFECT_NONLETHAL_STRIKE" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_REVERSED_BLADE" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_STEP_OF_MERCY" />
+				<div element="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BEARING_THE_BURDEN_OF_PAIN" />
+			</div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PERFECT_NONLETHAL_STRIKE" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_REVERSED_BLADE" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_STEP_OF_MERCY" />
+			<grant type="Archetype Feature" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BEARING_THE_BURDEN_OF_PAIN" />
+		</rules>
+	</element>
+
+	<element name="Perfect Nonlethal Strike" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PERFECT_NONLETHAL_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature with a melee attack, you can choose to strike a vital but nonlethal point. If you do, the creature is incapacitated until the end of its next turn or until it takes damage.</p>
+			<p class="indent">You can use this technique only once per turn.</p>
+		</description>
+		<sheet alt="Perfect Nonlethal Strike" usage="1 BP — 1/Turn">
+			<description>Melee hit: Incapacitate until target takes damage or its next turn ends.</description>
+		</sheet>
+	</element>
+
+	<element name="Reversed Blade" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_REVERSED_BLADE">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 1 Bushidō Point</em></p>
+			<p>When you hit a creature, you can reduce the damage dealt by an amount equal to your Wisdom modifier (minimum 1).</p>
+			<p class="indent">If you do, you gain one of the following effects:</p>
+			<ul>
+				<li>you gain advantage on the next attack roll you make against that creature</li>
+				<li>the creature has disadvantage on the next attack it makes</li>
+			</ul>
+		</description>
+		<sheet alt="Reversed Blade" usage="1 BP">
+			<description>Hit: give up {{gentle blade:wis}} damage for Adv on your next attack vs target or Disadv on its next attack.</description>
+		</sheet>
+		<rules>
+			<stat name="gentle blade:wis" value="1" bonus="base" />
+			<stat name="gentle blade:wis" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Step of Mercy" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_STEP_OF_MERCY">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points</em></p>
+			<p>When you reduce a creature to 0 hit points by dealing nonlethal damage, you can move up to your speed without provoking opportunity attacks, and you gain advantage on the next attack you make before the end of the turn.</p>
+		</description>
+		<sheet alt="Step of Mercy" usage="2 BP">
+			<description>Nonlethal KO: move up to your Speed without provoking. Adv on your next attack this turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Bearing the Burden of Pain" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_BEARING_THE_BURDEN_OF_PAIN">
+		<compendium display="false" />
+		<description>
+			<p><em>Cost: 2 Bushidō Points - Reaction</em></p>
+			<p>When an allied creature within 30 feet of you takes damage, you can use your reaction to take part of that pain upon yourself.</p>
+			<p class="indent">Reduce the damage the creature takes by an amount equal to: 1d10 + your Samurai level</p>
+			<p class="indent">You take damage equal to the amount reduced. This damage cannot be reduced in any way.</p>
+			<p class="indent">If you reduce all the damage taken by the ally, you can move up to 10 feet without provoking opportunity attacks.</p>
+		</description>
+		<sheet alt="Bearing the Burden of Pain" action="Reaction" usage="2 BP">
+			<description>Ally within 30 ft takes damage: absorb up to 1d10+{{level:samurai}} as unpreventable damage. If all absorbed, move up to 10 ft without provoking.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Restraining the Impulse" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RESTRAINING_THE_IMPULSE">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_RESTRAINING_THE_IMPULSE</requirements>
+		<description>
+			<p>You have learned to recognize the storm within you… and not let it take control. Your discipline is not meant only to guide the blade, but also to calm what might otherwise break free. Through your training, you have learned to share that stillness with those around you.</p>
+			<p class="indent">You gain the ability to cast Calm Emotions without expending a spell slot once per short rest. Wisdom is your spellcasting ability for this effect.</p>
+		</description>
+		<sheet alt="Restraining the Impulse" usage="1/Short Rest">
+			<description>Cast Calm Emotions free (DC {{bushido:dc}}).</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Oath of Not Killing" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_OATH_OF_NOT_KILLING">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_OATH_OF_NOT_KILLING</requirements>
+		<description>
+			<p>You have chosen a different Path.</p>
+			<p class="indent">When you reduce a creature to 0 hit points, you can choose not to kill it automatically (even when it normally would not be possible).</p>
+			<p class="indent">In addition, when you leave a creature alive in this way, you regain 1 Bushidō Point (once per turn).</p>
+		</description>
+		<sheet alt="Oath of Not Killing">
+			<description>Always allowed to spare at 0 HP. Regain 1 BP for doing so (1/turn).</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Relentless Spirit" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_RELENTLESS_SPIRIT">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_RELENTLESS_SPIRIT</requirements>
+		<description>
+			<p>Your choice does not make you weaker. It makes you more precise.</p>
+			<p class="indent">When you hit a creature that has not yet taken a turn in this combat, you deal extra damage equal to your Wisdom modifier.</p>
+			<p class="indent">In addition, you have advantage on initiative rolls.</p>
+		</description>
+		<sheet alt="Relentless Spirit">
+			<description>Adv on initiative. +{{wisdom:modifier}} damage vs foes yet to take their first turn.</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_INITIATIVE_ADVANTAGE" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Decisive Blow" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_DECISIVE_BLOW">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_DECISIVE_BLOW</requirements>
+		<description>
+			<p>You have learned how to end a fight without destroying your enemy.</p>
+			<p class="indent">Once per turn, when you hit a creature, you can declare a Decisive Blow before rolling damage:</p>
+			<ul>
+				<li>add half your Samurai level to the damage</li>
+				<li>the target must make a Constitution saving throw (DC = 8 + proficiency bonus + Wisdom modifier); on a failed save, the creature is incapacitated until the end of its next turn.</li>
+			</ul>
+		</description>
+		<sheet alt="Decisive Blow" usage="1/Turn">
+			<description>Hit, before damage roll: +{{level:samurai:half}} damage. DC {{bushido:dc}} Con save or Incapacitated through target's next turn.</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Path of Redemption" type="Archetype Feature" source="Chroniclemaker: Samurai Class" id="ID_CM_SAM_ARCHETYPE_FEATURE_GENTLE_BLADE_PATH_OF_REDEMPTION">
+		<requirements>!ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_PATH_OF_REDEMPTION</requirements>
+		<description>
+			<p>Your presence changes the battlefield.</p>
+			<p class="indent">When a creature within 20 feet of you would drop to 0 hit points, you can use your reaction to leave it at 1 hit point instead.</p>
+			<p class="indent">If you do:</p>
+			<ul>
+				<li>that creature cannot attack, and its speed is reduced to 0 until the end of its next turn</li>
+				<li>if it is an ally you regain 1 use of Resolve.</li>
+			</ul>
+		</description>
+		<sheet alt="Path of Redemption" action="Reaction">
+			<description>Within 20 ft, prevent drop to 0 HP. Target stays at 1 HP, Speed 0, no attacks through its next turn. Ally: regain 1 Resolve use.</description>
+		</sheet>
+	</element>
+
+	<!--Feature Replacement Grants-->
+	<element name="Bushidō Techniques Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_BUSHIDO_TECHNIQUES" />
+	<element name="Restraining the Impulse Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_RESTRAINING_THE_IMPULSE" />
+	<element name="Oath of Not Killing Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_OATH_OF_NOT_KILLING" />
+	<element name="Relentless Spirit Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_RELENTLESS_SPIRIT" />
+	<element name="Decisive Blow Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_DECISIVE_BLOW" />
+	<element name="Path of Redemption Feature Replacement" type="Grants" source="Internal" id="ID_INTERNAL_CM_SAM_FEATURE_REPLACEMENT_GENTLE_BLADE_PATH_OF_REDEMPTION" />
+
+</elements>
